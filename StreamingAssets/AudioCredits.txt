@@ -1,0 +1,33 @@
+Unlisted — Audio credits
+
+New Direction by Kevin MacLeod (incompetech.com)
+https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100677
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+The opening three minutes were excerpted, faded and encoded for looping during exploration.
+
+Mesmerizing Galaxy by Kevin MacLeod (incompetech.com)
+https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300011
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+The opening 22 seconds were excerpted, faded and encoded for the Dock A incident.
+
+The Complex by Kevin MacLeod (incompetech.com)
+https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300025
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+A 22-second excerpt starting at 1:44 was bass-adjusted, compressed, faded, and remixed with the estimated percussion at half amplitude for an unused alternate incident cue.
+
+The Dread by Kevin MacLeod (incompetech.com)
+https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100048
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+A 20-second excerpt starting at 0:30 was faded and encoded for an unused alternate suspicion cue.
+
+CZ-52 Pistol from Gunshot Sounds by Vincent Sevedge (Tabasco)
+Copyright (c) 2009 Vincent Sevedge
+https://opengameart.org/content/gunshot-sounds
+Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+The recording in sounds/cz.wav was trimmed to one shot, faded, downmixed to mono and resampled.
+The asset page lists CC0. This distribution uses the attribution license supplied with the recording in sounds/creativecommons.txt.

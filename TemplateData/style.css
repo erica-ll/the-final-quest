@@ -14,3 +14,9 @@ body { padding: 0; margin: 0 }
 #unity-build-title { float: right; margin-right: 10px; line-height: 38px; font-family: arial; font-size: 18px }
 #unity-fullscreen-button { cursor:pointer; float: right; width: 38px; height: 38px; background: url('fullscreen-button.png') no-repeat center }
 #unity-warning { position: absolute; left: 50%; top: 5%; transform: translate(-50%); background: white; padding: 10px; display: none }
+
+.unity-desktop #unity-canvas:not(:fullscreen) {
+    display: block;
+    width: min(960px, 100vw - 24px, (100vh - 62px) * 16 / 9) !important;
+    height: min(540px, (100vw - 24px) * 9 / 16, 100vh - 62px) !important;
+}

@@ -31,3 +31,9 @@ Creative Commons Attribution 3.0 Unported
 https://creativecommons.org/licenses/by/3.0/
 The recording in sounds/cz.wav was trimmed to one shot, faded, downmixed to mono and resampled.
 The asset page lists CC0. This distribution uses the attribution license supplied with the recording in sounds/creativecommons.txt.
+
+Game flute bonus (Mixkit SFX 2313)
+https://mixkit.co/free-sound-effects/game/
+Mixkit Sound Effects Free License
+https://mixkit.co/license/modal/sfxFree/
+Plays once when the crew manifest is confirmed.
